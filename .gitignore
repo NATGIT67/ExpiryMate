@@ -1,0 +1,35 @@
+# Local-only folders (AI agent notes, lecture slides)
+ai_agent_tool_prompt/
+Silde/
+
+# Flutter / Dart build output
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+**/android/.gradle/
+**/android/local.properties
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+*.iml
+.idea/
+.fvm/flutter_sdk
+
+# Secrets: never commit
+**/android/key.properties
+*.jks
+*.keystore
+.env
+.env.*
+**/google-services.json
+**/firebase_options.dart
+*service-account*.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
