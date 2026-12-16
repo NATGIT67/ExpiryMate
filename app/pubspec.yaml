@@ -1,0 +1,40 @@
+name: expirymate
+description: "ExpiryMate - track expiry and renewal dates, reminders and recipe suggestions."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  fl_chart: ^1.3.2
+  flutter:
+    sdk: flutter
+  go_router: ^18.2.1
+  logger: ^2.8.0
+  material_ui: ^1.1.0
+  path: ^1.9.1
+  sqflite: ^2.4.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+
+  fonts:
+    - family: IBMPlexSansThaiLooped
+      fonts:
+        - asset: assets/fonts/IBMPlexSansThaiLooped-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/IBMPlexSansThaiLooped-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/IBMPlexSansThaiLooped-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/IBMPlexSansThaiLooped-Bold.ttf
+          weight: 700
