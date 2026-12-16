@@ -10,7 +10,7 @@ Course project for 226314 Mobile Software Development, School of ICT, University
 | Folder | Contents |
 |---|---|
 | `app/` | Flutter project (pages, services, widgets, models) |
-| `docs/` | Reports (PDF), mockups, design notes |
+| `docs/` | `report/` Word + PDF reports, `GIT_GUIDE.txt` git cheat sheet, design notes |
 | `database/` | Supabase / PostgreSQL schema and SQL scripts |
 
 ## Status
